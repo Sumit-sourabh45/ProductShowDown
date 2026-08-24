@@ -1,0 +1,20 @@
+[
+  {
+    "component": "productshowdown",
+    "componentPrimaryName": "Product Showdown",
+    "templateID": 804401,
+    "entities": [],
+    "query": "",
+    "queryObject": {
+      "type": "query",
+      "intent": "product-discovery"
+    },
+    "componentEnabled": true,
+    "keyword": [],
+    "disambiguationType": 1,
+    "time": "2026-08-24T06:35:28.017Z",
+    "quickView": 3,
+    "queryRegex": "(.+)\\s+vs\\s+(.+)",
+    "componentType": "internal"
+  }
+]
